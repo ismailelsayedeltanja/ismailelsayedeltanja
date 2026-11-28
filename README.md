@@ -1,5 +1,5 @@
 
-
+<img src="assets/banner.svg" width="100%" alt="Ismail Elsayed Ismail, AI Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=FF6A2A&center=true&vCenter=true&width=920&height=52&lines=Artificial+Intelligence+Engineer+%28LLM%2FVLM+%26+Document+AI%29.;Transforming+complex+data+into+real-world+applications.;Fine-tuning+LLMs%2C+RAG%2C+and+Agentic+RAG+systems.;Generative+AI+solutions+and+secure+DevSecOps+pipelines." alt="Artificial Intelligence Engineer (LLM/VLM & Document AI)." />
 
