@@ -178,21 +178,21 @@
   </g>
 
   
-  <g>
+<g>
     <circle class="dot-1" cx="942" cy="118" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-1" x="962" y="123">LLM</text>
+    <text class="skill-text txt-1" x="962" y="123">AGENT</text>
 
     <circle class="dot-2" cx="942" cy="158" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-2" x="962" y="163">RAG</text>
+    <text class="skill-text txt-2" x="962" y="163">MULTI-AGENT</text>
 
     <circle class="dot-3" cx="942" cy="198" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-3" x="962" y="203">MULTI-AGENT</text>
+    <text class="skill-text txt-3" x="962" y="203">LLM</text>
 
     <circle class="dot-4" cx="942" cy="238" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-4" x="962" y="243">FINE-TUNING</text>
+    <text class="skill-text txt-4" x="962" y="243">RAG SYSTEM</text>
 
     <circle class="dot-5" cx="942" cy="278" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-5" x="962" y="283">AGENT</text>
+    <text class="skill-text txt-5" x="962" y="283">FINE-TUNING</text>
   </g>
 
   
