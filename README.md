@@ -109,18 +109,12 @@ Production AI systems shipped from model fine-tuning to scalable deployment.
 
 </div>
 
-## This year
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ismailelsayedeltanja&bg_color=08080c&color=e4e4e7&line=ff6a2a&point=ffb040&area=true&hide_border=true&custom_title=Shipping" width="100%" alt="Contribution activity" />
-
 </div>
 
 ## Reach me
 
 Based in **Riyadh, Saudi Arabia** · Building production LLMs, Agentic RAG, and Document AI systems.
 
-**[sayedaidev@gmail.com](mailto:sayedaidev@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ismail-elsayed-ai)** · **[GitHub](https://github.com/ismailelsayedeltanja)**
+**[Gmail](mailto:sayedaidev@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ismail-elsayed-ai)** · **[GitHub](https://github.com/ismailelsayedeltanja)** · **[WhatsApp](+20 1223277986)** · **[Phone](+966 0503503000)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080c,55:9a3412,100:ff6a2a&height=130&section=footer&animation=twinkling" width="100%" alt="" />
