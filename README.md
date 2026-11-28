@@ -15,7 +15,7 @@ End-to-end LLM, Agentic RAG, and voice AI systems.
 | --- | --- |
 | **[Autonomous LinkedIn AI Agent](https://github.com/ismailelsayedeltanja/linkedin-ai-agent)** | End-to-end Human-in-the-Loop AI Agent built with Python, FastAPI, Groq API, Claude, and Pydantic to automate weekly technical LinkedIn content. Scrapes and ranks Reddit and Hacker News trends, orchestrates drafting, revision, and approval via an **18-endpoint REST API** and interactive Telegram Bot, and publishes directly through the LinkedIn API. |
 | **Advanced Multi-Agent Legal RAG** | Enterprise-grade Legal RAG system with API integration using LangGraph, Qdrant, Prompt Engineering, Vector Databases, and BGE-M3 embeddings. Uses Hybrid Search (Dense + BM25) and Reranking to boost retrieval precision by **98%**, with multi-agent automated query and self-correction to eliminate hallucinations. |
-| **Code Generation** | Domain-specific code generation by fine-tuning Qwen and open-source LLM variants with LoRA and QLoRA via Hugging Face Transformers and PEFT. Integrates Pydantic for structured output validation and multi-backend OpenAI-compatible inference (Qwen / OpenAI / Ollama). |
+| **[Code Generation](https://github.com/ismailelsayedeltanja/Fine-tuned-code-generation-with-Qwen-and-LoRA)** | Domain-specific code generation by fine-tuning Qwen and open-source LLM variants with LoRA and QLoRA via Hugging Face Transformers and PEFT. Integrates Pydantic for structured output validation and multi-backend OpenAI-compatible inference (Qwen / OpenAI / Ollama). |
 | **Lehja AI** | Voice-based conversational system in the Saudi dialect built by fine-tuning a base model with LoRA/QLoRA and integrating STT, LLM, and TTS systems via a custom pipeline. |
 
 ## Experience
