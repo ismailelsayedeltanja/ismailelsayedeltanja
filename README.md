@@ -115,6 +115,7 @@ Production AI systems shipped from model fine-tuning to scalable deployment.
 
 Based in **Riyadh, Saudi Arabia** · Building production LLMs, Agentic RAG, and Document AI systems.
 
-**[Gmail](mailto:sayedaidev@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ismail-elsayed-ai)** · **[GitHub](https://github.com/ismailelsayedeltanja)** · **[WhatsApp](+20 1223277986)** · **[Phone](+966 0503503000)**
+
+**[Gmail](mailto:sayedaidev@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ismail-elsayed-ai)** · **[GitHub](https://github.com/ismailelsayedeltanja)** · **[WhatsApp](https://wa.me/201223277986)** · **[Phone](tel:+966503503000)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080c,55:9a3412,100:ff6a2a&height=130&section=footer&animation=twinkling" width="100%" alt="" />
