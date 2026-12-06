@@ -194,9 +194,6 @@
     <circle class="dot-5" cx="942" cy="278" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
     <text class="skill-text txt-5" x="962" y="283">FINE-TUNING-</text>
 
-    <circle class="dot-5" cx="942" cy="278" r="5" fill="#ff6a2a" filter="url(#glowSoft)" />
-    <text class="skill-text txt-5" x="962" y="283">TTS-Reasoning_Models-</text>
-
 </g>
 
   
